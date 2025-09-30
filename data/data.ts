@@ -20,7 +20,7 @@ export const siteData = {
       "Gracias por la confianza, por la claridad cuando hace falta y por el humor en los días cargados.",
       "Este jardín digital no busca exagerar nada; es un detalle para dejar constancia de mi gratitud y respeto.",
       "Ojalá estas flores amarillas te recuerden lo valiosa que eres como amiga y como persona.",
-      "Con aprecio sincero,",
+      "Con aprecio sincero, Brad",
     ],
   },
   footer: {
